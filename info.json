@@ -1,0 +1,12 @@
+﻿{
+  "name": "lo_ir3_molten_casts",
+  "version": "0.1.0",
+  "title": "LO IR3 Molten Casts",
+  "author": "Lord Odin",
+  "factorio_version": "2.0",
+  "description": "Standalone molten casting machine inspired by IR3. Adds molten iron/copper casting recipes when Space Age is present.",
+  "dependencies": [
+    "base >= 2.0.0",
+    "? space-age"
+  ]
+}

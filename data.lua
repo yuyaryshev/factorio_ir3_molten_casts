@@ -1,0 +1,6 @@
+﻿require("prototypes.custom-input")
+require("prototypes.categories")
+require("prototypes.item")
+require("prototypes.entity")
+require("prototypes.recipe-machine")
+require("prototypes.recipes")
